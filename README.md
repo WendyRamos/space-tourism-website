@@ -21,7 +21,7 @@ Sitio web responsive de turismo espacial desarrollado con React, Tailwind CSS y 
 
 ## Demo
 
-[Ver proyecto](https://space-tourism-website-delta.vercel.app)
+[Ver proyecto](https://space-tourism-website-drlz.vercel.app/)
 
 ## Instalación
 
